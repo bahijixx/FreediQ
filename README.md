@@ -2,7 +2,7 @@
 
 **FreediQ Pro** is a browser-based toolkit for YouTube creators. It brings public-video research, channel gap analysis, keyword comparison, AI-assisted scripts, video shot planning, thumbnail prompts, and GitHub skill discovery into one workspace.
 
-[Read this README in Arabic](README_AR.md) · [GitHub repository](https://github.com/bahijixx/FreediQ) · **Live app:** add the deployed website URL here.
+[Read this README in Arabic](README_AR.md) · [GitHub repository](https://github.com/bahijixx/FreediQ) · **Live app:** a[dd the deployed website URL here](https://bahijixx.github.io/FreediQ/).
 
 > **Suggested GitHub repository description:** Bilingual YouTube creator toolkit for competitor research, channel gap analysis, keyword ideas, AI scripts, video planning, thumbnail prompts and GitHub skills.
 
