@@ -1,169 +1,222 @@
-# FreediQ Pro — Free YouTube Research, SEO & AI Creator Studio
+# freediQ by Bahijix — Free YouTube Research, SEO, Competitor Studio & AI Creator Workspace
 
-**FreediQ Pro** is a browser-based toolkit for YouTube creators. It brings public-video research, channel gap analysis, keyword comparison, AI-assisted scripts, video shot planning, thumbnail prompts, and GitHub skill discovery into one workspace.
+**freediQ by Bahijix** is a bilingual (**Arabic RTL / English LTR**) YouTube research, SEO, competitor teardown, and AI video production workspace. It combines live public YouTube market analytics, real YouTube & Google autocomplete intent discovery, a Google Studio-style **Competitor Video Studio** with **AI Vision thumbnail analysis**, a synced **AI Script & Video Director** shot table, a **Thumbnail Studio** with mobile/competitor feed previews, and a persistent **Priority Basket & Video Projects Hub** with Excel (`.csv`), Text (`.txt`), and printable HTML/PDF exports.
 
-[Read this README in Arabic](README_AR.md) · [GitHub repository](https://github.com/bahijixx/FreediQ) · **Live app:** (https://bahijixx.github.io/FreediQ/).
+> **Suggested GitHub repository description:** Bilingual YouTube creator toolkit for market & competitor research, exact video tag spying, AI Vision thumbnail teardown, YouTube/Google autocomplete intent, A/B title scoring, synced AI scripts & shot planning, and video project briefs.
 
-> **Suggested GitHub repository description:** Bilingual YouTube creator toolkit for competitor research, channel gap analysis, keyword ideas, AI scripts, video planning, thumbnail prompts and GitHub skills.
+[GitHub repository](https://github.com/bahijixx/FreediQ) · **Live app:** [https://bahijixx.github.io/FreediQ/](https://bahijixx.github.io/FreediQ/) · **Author:** [Bahijix](https://www.youtube.com/@bahijix)
 
-## GitHub topics
+## GitHub Topics
 
-Add these as repository Topics in GitHub’s repository settings. Topics are separate from README text; listing them here does not apply them automatically.
+Add these as repository **Topics** in GitHub repository settings. Topics are separate from README text; listing them here does not apply them automatically.
 
-`youtube` · `youtube-analytics` · `youtube-seo` · `youtube-keyword-research` · `youtube-creator-tools` · `competitor-analysis` · `content-gap-analysis` · `ai-content-creation` · `youtube-script-generator` · `video-planning` · `thumbnail-design` · `prompt-generator` · `arabic` · `bilingual` · `vanilla-javascript` · `cloudflare-pages`
+`youtube` · `youtube-analytics` · `youtube-seo` · `youtube-keyword-research` · `youtube-creator-tools` · `competitor-analysis` · `content-gap-analysis` · `ai-content-creation` · `youtube-script-generator` · `video-planning` · `thumbnail-design` · `multimodal-ai` · `arabic` · `bilingual` · `react` · `typescript` · `vite` · `tailwindcss`
 
-### Search terms
+### Target Search Terms
 
-YouTube competitor analysis, YouTube channel analysis, YouTube keyword research, YouTube SEO tool, content gap analysis, AI YouTube script writer, video shot planner, YouTube thumbnail prompt generator, Arabic YouTube creator tools.
+YouTube competitor analysis, YouTube SEO tool, YouTube tag extractor, YouTube keyword research Arabic, bilingual Arabic English YouTube tool, YouTube autocomplete search intent, AI YouTube script writer, video shot list planner, YouTube thumbnail analyzer AI Vision, YouTube title A/B analyzer, 1of10 outlier multiplier, YouTube creator project planner.
 
-## Product sections
+---
 
-The current project is a static, single-page HTML application. Its sections and functions are described below. API-powered features use the visitor’s own keys where required. Scores and opportunity labels are FreediQ calculations, not official YouTube rankings or search-volume figures.
+## Screenshots
 
-### 1. My Accounts — Bahijix creator page
+> Add real PNG captures from the running app under `docs/screenshots/` using the filenames below so they render automatically on GitHub and improve image search discovery.
 
-A branded page with links to Bahijix’s YouTube, TikTok, Instagram, and Facebook profiles. It also displays up to 16 recent YouTube uploads. The page tries the project’s `videos.json` file or `/api/bahijix-videos` endpoint first, then a public YouTube RSS feed through rss2json, and finally the YouTube Data API if a key is available. A refresh button retries the feed.
+| Screen | Preview |
+| --- | --- |
+| **Market Explorer & Quick AI Card** | `![freediQ Market Explorer showing YouTube demand, difficulty, opportunity scores, outlier videos, and Quick AI recommendations](docs/screenshots/01-market-explorer.png)` |
+| **Competitor Video Studio (AI Vision Teardown)** | `![freediQ Competitor Video Studio comparing competitor title score, tags, description, and AI Vision thumbnail critique side-by-side](docs/screenshots/02-competitor-studio.png)` |
+| **Exact Video Tag & SEO Spy Modal** | `![freediQ exact video tag spy modal showing extracted tags, 500-character YouTube quota bar, hashtags, and full description](docs/screenshots/03-video-seo-spy.png)` |
+| **Keywords, Autocomplete Intent & Tag Gap Finder** | `![freediQ Keywords Lab with YouTube and Google autocomplete intent tags, 500-char Tag Pack builder, and Competitor Tag Gap Finder](docs/screenshots/04-keywords-gap-finder.png)` |
+| **Synced AI Script & Video Director** | `![freediQ unified script and shot list table synced with keyword-aware shooting style detection](docs/screenshots/05-ai-script-director.png)` |
+| **Thumbnail Studio & Mobile Competitor Preview** | `![freediQ Thumbnail Studio with live prompt builder and YouTube mobile/desktop/sidebar feed preview](docs/screenshots/06-thumbnail-studio.png)` |
+| **Priority Basket & Video Projects Hub** | `![freediQ Priority Basket and Video Projects Hub with ordering, pinning, and CSV/TXT/printable PDF brief exports](docs/screenshots/07-priority-projects.png)` |
 
-This is a public creator showcase, not Google sign-in or an account-connection feature. The profile links and YouTube channel ID are currently set to Bahijix in the code.
+---
 
-### 2. Market Explorer — YouTube competitor research
+## Product Sections & Capabilities
 
-Searches public YouTube videos for a keyword. Filters include country, search language, publication period, video duration, excluded words, and a country/language restriction option. Results can be sorted by opportunity score, views per day, outlier multiplier, engagement, total views, or publication date. The page shows video and channel details, links to the public videos, and can export results as CSV.
+API-powered research uses the visitor's own **YouTube Data API v3** key and optional **Gemini**, **OpenAI**, or **Anthropic (Claude)** API key. All freediQ scores, grades, and opportunity labels are transparent mathematical calculations derived from the returned public sample—never official YouTube rankings, private YouTube Studio analytics, or fabricated search-volume figures.
 
-The live search uses the YouTube Data API and requests up to 50 matching videos before fetching their public statistics and channel information. Country filtering uses public channel-country data when available; it does not reveal where a channel’s viewers live. Channels with no public country value may remain in the results.
+### 1. Market Explorer — Bilingual YouTube Competitor Research
 
-### 3. Channel & Gap Analysis — competitor channel review
+- Searches public YouTube videos with **bilingual Arabic + English query support** (e.g., `شرح أداة vidIQ`), automatic alias expansion for popular tech brands and creator tools, and filter-drop diagnostics with one-click relax options.
+- Includes **"Match YouTube Search"** mode (`days: all`, primary `relevance` ordering preserved with `ytRank`, and direct YouTube comparison link) alongside momentum/outlier discovery mode.
+- Filters by country, search language, publish window, duration, excluded words, strict language, and local-signal priority (`localOnly` / `localFirst`).
+- Displays market **Demand**, **Difficulty**, **Opportunity**, **HHI Monopoly Concentration**, **recommended winning duration**, **Best Time to Publish** heatmap (from competitor timestamps), and **true 1of10 per-channel outlier baselines** (comparing each video against its own channel's recent median views).
+- Includes a **Quick AI Recommendations** card directly above results after search, summarizing winning titles, tags, description hook, differentiation angle, thumbnail direction, and top competitors.
+- Features an upgraded **Video Tag & SEO Spy Modal** showing exact extracted `tags` as clickable copyable chips with YouTube's **500-character quota bar**, extracted `#hashtags`, full competitor description viewer (up to 2,500 chars), high-res thumbnail preview, honest Studio-empty-tags fallback (extracting title keywords & hashtags when hidden tags are omitted), one-click **Send Tags to Gap Finder / Tag Pack**, **Open Full Teardown**, and **AI Plan & Script for This Video**.
+- Supports CSV export, Watchlist saving, and snapshot comparison over time.
 
-Accepts a YouTube channel URL, `@handle`, or channel ID. It retrieves public channel information and up to 20 recent uploads, then shows the median views, average public engagement, long-video share, frequently used public tags, and videos that outperform the channel’s median.
+### 2. Competitor Video Studio — Side-by-Side Teardown & AI Vision
 
-The built-in gap checks look for signals such as no Shorts in the sampled videos, a low share of videos longer than ten minutes, videos above 1.5 times the sample median, and videos below 0.6 times the median. An optional AI report proposes five video ideas using a compact summary of the channel’s recent videos and tags. These are heuristic prompts for research, not guarantees of demand or performance.
+- Paste any YouTube video URL (`watch?v=...`, `youtu.be/...`, `shorts/...`, or 11-character ID) or jump directly from any Market Explorer result.
+- **Sticky side panel:** HD thumbnail preview, channel metadata, publish date, duration, **Title Strength vs. Market Average** comparison bar, views, VPH, true channel outlier multiplier, SEO score, and quick links.
+- **Side-by-side AI upgrade cards:**
+  1. **Titles:** Competitor title & live score vs. AI-generated stronger original titles with angle labels, live scores, A/B testing, Copy, and **Prioritize**.
+  2. **Tags:** Exact competitor tags (with 500-char quota bar) vs. AI competing 4-tier tag set (`<= 500` chars) with **Send to Gap Finder**, Copy All, and **Prioritize**.
+  3. **Description & Hashtags:** Full competitor description and extracted hashtags vs. upgraded SEO description (hook above the fold, `00:00` chapters, engagement question, 2–3 targeted hashtags).
+  4. **AI Vision Thumbnail Analysis:** Sends the actual competitor thumbnail pixels (via SSRF-restricted `/api/proxy-image` on the server or CORS fallback) to your configured **Gemini**, **OpenAI**, or **Claude** Vision model, returning an honest mobile-CTR critique, 0–3 bold thumbnail words, and a concrete English photographic art-direction prompt ready to open in **Thumbnail Studio** or save to **Priority Basket**.
 
-### 4. Keyword Lab — keyword comparison and planning
+### 3. Keywords & Autocomplete Lab — Search Intent, Tag Pack & Gap Finder
 
-Compares up to five keywords using YouTube search-result samples. It displays an estimated demand score, an opportunity score, title saturation, and a combined score. Tags found in the latest Market Explorer results can be added to the comparison. The section also creates title angles and a three-video roadmap, either from built-in templates or with the selected AI provider.
+- Fetches **live YouTube and Google autocomplete suggestions** with automatic query modifiers (how-to, best, vs, price, review) and classifies phrases by **search intent** (`howto`, `comparison`, `commercial`, `question`, `trending`, `informational`)—no fake monthly search volume numbers.
+- **Batch Keyword Ranker:** Compares up to 5 keywords against live YouTube result samples, scoring estimated Demand, Difficulty, Title Saturation, Small-Channel Breakout %, HHI Monopoly, and Opportunity.
+- **500-Character Optimal Tag Pack Builder:** Automatically builds balanced 4-tier tag packs (Primary, Long-Tail, Breakout, Related/Entities) within YouTube's exact 500-character budget (accounting for commas and multi-word quotes), copyable as comma-separated tags or hashtags, or sent straight to **Priority Basket**.
+- **Competitor Tag Gap Finder:** Paste your draft tags to instantly reveal high-performing tags competitors use that you are missing.
+- Optional AI keyword expansion grounded strictly in the real sample.
 
-The displayed scores are calculated from the returned sample. They are not Google Trends data, official YouTube search volume, or an official keyword-difficulty metric.
+### 4. Title Analyzer A/B
 
-### 5. AI Strategy & Script Writer — video outline and script
+- Scores single titles or compares **Title A vs. Title B** side-by-side against your target keyword and market average length.
+- Shows realistic **mobile and desktop feed truncation previews**, character/word counts, keyword placement checks, power-word/number signals, AI rewrite suggestions with distinct psychological angles, and rival title benchmarks from the current search.
+- Includes one-click **Prioritize** on both the A/B winner and AI-rewritten suggestions.
 
-Builds a structured video plan from the topic, format, target duration, audience, and speaking tone. Formats include tutorials, reviews, comparisons, stories or documentaries, list videos, and Shorts. The local outline includes a creative angle, hook, open loop, runtime-scaled chapters, and an end-screen bridge. An optional switch adds a 0–90-second opening breakdown.
+### 5. Channel & Gap Analysis
 
-The “Write Full Script with AI” action sends the request to the selected Gemini, OpenAI, or Anthropic provider. The output can be copied. AI results depend on the provider, model, prompt, API limits, and user-supplied information.
+- Accepts a YouTube channel URL, `@handle`, or channel ID (`UC...`), retrieves public channel metrics and recent uploads, and benchmarks every video against the **channel's own median views** (true outlier logic).
+- Supports **head-to-head two-channel comparison**, top public tag frequency, duration share, breakout winners, underperformers, and optional AI channel growth audit with original series ideas.
 
-### 6. Video Director — editable shot plan
+### 6. AI Strategy, Retention Script, 30s Hook Analyzer & SEO Checklist
 
-Creates a practical shot schedule from a topic and video duration. Choose from six styles: talking head, tech review, screen tutorial, vlog/documentary, visual comparison, and vertical Shorts/Reels. Further choices include primary shot size, visual pacing, and lighting. The plan includes timing, shot suggestions, execution notes, and production notes for camera, audio, lighting, and editing. An optional opening breakdown covers 0–90 seconds. The result can be refined with AI, edited, and copied.
+- Builds holistic video plans scoped to the **Market**, a **Channel**, or a specific **Competitor Video**—powered by embedded, hidden expert system prompts structured with explicit `<role>`, `<rules>`, `<structure>`, and `<avoid>` frameworks (high-AVD spoken pacing, anti-intro mandate, mini open loops every 60–75s, bracketed B-roll cues, mobile + TV packaging synergy, zero fabricated metrics).
+- Supports **Arabic**, **Moroccan Darija**, **English**, and **French** report/script output.
+- **Unified Synced Scene Table:** Keeps every spoken script line locked directly to its corresponding shot, angle, camera movement, lighting, audio/SFX, on-screen text, and B-roll note.
+- **First 30-Second Hook Generator & Retention Analyzer:** Generates 3 distinct zero-filler opening hooks (Bold Contrast/Proof, Costly Mistake/Question, Direct Result Tease), scores word count and pacing live, pushes any chosen hook directly into Scene 1, or saves it to your active project.
+- **Interactive Pre-Publish SEO Checklist:** Tracks title, description, tags, hook, synced scenes, and thumbnail verification readiness live before publishing.
 
-### 7. Thumbnail Studio — thumbnail concept and prompt
+### 7. Video Director — Keyword-Aware Shot Planner
 
-Builds an editable image-generation prompt using the topic and selectable visual elements. Options cover aspect ratio, art style, composition, facial expression, lighting, color palette, and camera lens. A preview reflects the topic and selected options. The section can load up to six strong results from the most recent Market Explorer search as references, add an optional reference-image URL to the prompt, improve the prompt with AI, copy it, or request image generation through Gemini when configured.
+- Automatically detects the **shooting niche profile** from your active search keyword or video title (comparison, tech review, unboxing, tutorial, cooking, vlog, finance, news, fitness, documentary, or general) and recommends matching shooting style, shot size, pacing, lighting hints, and B-roll ideas—all editable.
+- Shares the **exact same synced scene table** with AI Strategy so script lines and shot directions never drift apart.
+- Generates gap-free timecoded shot lists from `00:00` to the full runtime and refines them with your selected AI provider.
 
-The app can also be used without an image API key: copy the prompt and paste it into an image tool of your choice. The prompt builder does not guarantee that an image model will render text, faces, or exact layouts correctly.
+### 8. Thumbnail Studio — Prompt Builder & Mobile/Competitor Preview
 
-### 8. Prompt Generator & Image Gallery
+- Interactive photographic prompt builder covering aspect ratio (`16:9`, `9:16`, `1:1`), camera & lens (`DSLR 50mm`, `24mm Wide`, `Macro`, `85mm Bokeh`, `Smartphone POV`, `Top-Down Flatlay`), visual style, composition, lighting, bold text overlay (`0–3` words), uploaded reference images, and web reference image URLs with assigned roles.
+- Supports direct **AI prompt enhancement**, optional **Gemini image generation** (when configured with an image-capable paid Gemini key), undo history, **Prioritize** button, and receiving Vision-generated prompts directly from **Competitor Video Studio**.
+- Includes a **Mobile / Desktop / Sidebar Feed Previewer** showing your thumbnail (with optional safe-zone overlay) right alongside real competitor videos from your current market search.
 
-The Prompt Generator combines a free-text goal with selectable role, output-format, and tone instructions. It can produce a prompt, improve it using the selected AI provider, and copy it.
+### 9. Priority Basket & Video Projects Hub
 
-The Gallery contains built-in examples for product photography, thumbnails, portraits, 3D, cinematic scenes, and food photography. Users can filter by category or text, add their own idea, optionally prepend identity-preservation instructions for a reference image, and copy the resulting prompt. It can also load examples from public GitHub README files. GitHub content may be unavailable; check each source repository’s license and attribution terms before reusing third-party material.
+- A universal **`Prioritize` (`أولوية`)** button across Market Explorer, Competitor Video Studio, Keywords Lab, Title Analyzer A/B, AI Strategy, and Thumbnail Studio collects any **title, tags, description, hashtag, thumbnail prompt, idea, 30s hook, or script** into your active **Video Project**.
+- Supports **multiple saved projects** persisted in `localStorage` with workflow status (`Idea` / `Filming` / `Ready`), item type filters, up/down reordering, star pinning, inline personal notes, manual item entry, and linked production snapshots (saved hook & synced scenes with one-click resume in **AI Plan** or **Video Director**).
+- **One-click exports:**
+  - **Excel (`.csv`)** with UTF-8 BOM for clean Arabic spreadsheet rendering.
+  - **Plain Text (`.txt`)** organized by priority, hook, assets, and synced shots.
+  - **Printable Production & Publish Brief (`.html` / Save as PDF)** with built-in clean print stylesheet.
 
-### 9. GitHub Skills Finder
+### 10. History, Watchlist & My Accounts
 
-Searches GitHub repositories using platform, skill type, subject area, and a custom term. It scans a limited set of matching repositories for files named `SKILL.md`, then offers preview, copy, download, and repository links. A GitHub token is optional and can help with GitHub API access limits. Skills are third-party instructions; read and assess them before using them with an AI assistant.
+- **History & Watchlist:** Keeps up to 20 recent market snapshots (with view-growth delta tracking when re-running searches) and up to 80 saved competitor videos locally in your browser.
+- **My Accounts (Bahijix):** Branded creator showcase with links to YouTube, Instagram, TikTok, and Facebook plus latest public YouTube uploads via `/api/bahijix-videos` (Node server) with fallback support.
 
-### 10. Saved Videos
+### 11. Settings, Language & Theme
 
-Stores selected videos from Market Explorer in a local watchlist. The list is kept in this browser and can be cleared or edited by removing individual items. It is not synchronized across devices.
+- Configure **YouTube Data API v3** key and choose between **Gemini**, **OpenAI**, or **Anthropic (Claude)** with dynamic model discovery, connection tests, and optional Gemini image generation toggle.
+- Switch instantly between **Arabic (RTL)** and **English (LTR)**, and **Dark / Light** themes.
 
-### 11. History
+---
 
-Keeps up to 20 recent searches in the browser, including the query, result count, and date. A saved query can be sent back to Market Explorer. The history can be cleared.
+## How the Scores Work
 
-### 12. Settings, language, and theme
+All metrics are computed transparently in client-side TypeScript (`src/lib/analytics.ts` and `src/lib/ai.ts`) from public YouTube Data API samples:
 
-Settings accept a YouTube Data API v3 key and keys for Gemini, OpenAI, or Anthropic. Choose the text-AI provider and configure Gemini model names. The connection test checks the selected services, and keys can be cleared. Arabic and English interface labels and light and dark themes are available. The layout adapts to smaller screens.
+### Video Momentum Score (`0–100`)
+- **45%** Speed (normalized Views per Hour)
+- **25%** Views-to-Subscribers ratio (`V/S`)
+- **15%** Weighted Engagement (`(likes + 3 × comments) / views × 100`)
+- **15%** Video Metadata SEO Score (`0–100`)
 
-## Getting started
+### Video Metadata SEO Score (`0–100`)
+- **Title fundamentals (42 pts):** keyword in first 42 chars (`20`), optimal length 40–68 chars (`14`), number/bracket/power word (`8`)
+- **Description fundamentals (30 pts):** keyword in first 160 chars (`10`), rich description `>= 200` chars (`10`), `00:00` chapters (`5`), `#hashtags` (`5`)
+- **Tag fundamentals (28 pts):** `>= 8` tags (`16`), total budget `160–500` chars (`12`)
 
-1. Open the deployed app, or serve `index.html` from a local web server. No package manager or build step is included in this repository.
+### Market Opportunity Metrics (`0–100`)
+- **Demand (`0–100`):** Logarithmic blend of median VPD (`55%`) and top-10 average VPH (`45%`)
+- **Difficulty (`0–100`):** Channel authority (`35%`) + exact title match % (`25%`) + exact tag match % (`15%`) + normalized HHI channel monopoly (`25%`)
+- **Small-Channel Breakout Score:** Share of `< 50K`-sub channels outperforming `0.85 × median VPH` or achieving `V/S >= 1.5`
+- **Overall Opportunity (`0–100`):** `0.40 × Demand + 0.35 × (100 - Difficulty) + 0.25 × Breakout`
 
-1. For live YouTube research, create a YouTube Data API v3 key and enter it in **Settings**.
+### Batch Keyword Ranker (up to 5 keywords)
+- Samples up to 25 public YouTube videos per keyword.
+- **Demand:** log-scaled median VPD
+- **Difficulty:** `0.40 × Authority + 0.30 × Exact Title % + 0.30 × HHI Monopoly`
+- **Opportunity:** `0.40 × Demand + 0.35 × (100 - Difficulty) + 0.25 × Small-Channel % (<50K subs)`
 
-1. For AI writing, prompt enhancement, AI gap reports, or Gemini image generation, add the relevant provider key. Select the text provider before using its AI features.
+### 1of10 Channel Outlier Multiplier
+- When fetched, divides a video's views by **its own channel's recent median views** (sampled from up to 15 recent uploads), highlighting videos genuinely overperforming relative to their creator's baseline rather than raw channel size.
 
-1. Start with Market Explorer or Channel & Gap Analysis, then send a topic to the script, director, or thumbnail tools.
+### Demo Data
+- Demo Data buttons display synthetic examples strictly to explore the interface and formulas. Never treat demo numbers as real market evidence.
 
-1. Use Demo Data buttons to inspect supported layouts without running a live YouTube search.
+---
 
-Some functions also contact GitHub or rss2json directly from the browser. They need an internet connection and may be affected by provider availability, rate limits, or browser CORS policies.
+## Tech Stack & Architecture
 
-## API keys and privacy
+- **Frontend:** React 19, TypeScript, Vite, Tailwind CSS v4, Lucide Icons, Recharts.
+- **Server (`server.ts`):** Express + Vite dev middleware exposing lightweight public helper routes:
+  - `/api/health` — server health check.
+  - `/api/suggest` — YouTube & Google autocomplete proxy with caching and intent modifiers.
+  - `/api/bahijix-videos` — YouTube RSS feed resolver with in-memory caching.
+  - `/api/proxy-image` — SSRF-protected image proxy strictly allowlisted to official YouTube thumbnail hosts (`i.ytimg.com`, `img.youtube.com`, `yt3.ggpht.com`) returning base64 data for **AI Vision thumbnail analysis**.
+  - `/api/download-standalone` — downloads the built single-file standalone bundle (`dist/standalone.html`).
+- **Standalone Export:** `npm run build` compiles the Vite app **and** runs `scripts/build-standalone.mjs` to output a portable single-file HTML bundle (`dist/standalone.html` / `freediQ-Bahijix.html`).
 
-FreediQ is a client-side application. In the supplied code, requests to YouTube, Gemini, OpenAI, and Anthropic are made directly from the visitor’s browser. The application does not include its own server-side API proxy or user-authentication system.
+---
 
-Keys are held in the page’s browser state while the app is open. If **Save keys locally in this browser** is enabled, the settings are written to that browser’s `localStorage`. Browser storage is not a secret vault: the key can be accessed by the local user and by scripts running in the same site origin. Never commit API keys to GitHub, share them in screenshots, or use an unrestricted key on a public or shared device. Apply provider-side API restrictions and usage limits. A server-side proxy with authentication and rate limiting is a better fit if the project later needs centrally managed keys or public multi-user access.
+## Getting Started
 
-The app does not connect to a Google account and cannot retrieve private YouTube Studio analytics. Channel and video research is based on data returned by public YouTube APIs. API providers may apply quotas, billing, and their own terms.
+```bash
+# 1. Install dependencies
+npm install
 
-## How the scores work
+# 2. Run the full development server (React + Express proxy routes)
+npm run dev
 
-### Market Explorer score
+# 3. Type-check and build both web dist/ and portable dist/standalone.html
+npm run lint
+npm run build
+```
 
-The page derives views per day from a video’s public view count and age. Its opportunity score combines a velocity component (55%), an outlier component (30%), and an engagement component (15%). The outlier compares video views with the channel’s public subscriber count. Engagement is calculated as `(likes + comments) / views × 100` when those public values are available.
+1. Open the app in your browser and go to **Settings**.
+2. Enter your **YouTube Data API v3** key for live video, channel, and single-video teardown searches.
+3. Choose an AI text provider (**Gemini**, **OpenAI**, or **Anthropic / Claude**) and paste your key to enable **Quick AI**, **Competitor Teardown & Vision**, **AI Strategy & Scripts**, **30s Hook Generator**, **Director refinement**, and **Thumbnail prompt enhancement**.
+4. Optionally enable **paid Gemini image generation** in Settings if you want thumbnails generated directly inside the app.
 
-This is an internal sorting heuristic over the current search results. It is not YouTube’s recommendation score, an expected-view forecast, or proof that a topic will succeed.
+---
 
-### Keyword Lab scores
+## API Keys, Privacy & Security
 
-The live keyword sample contains up to 15 videos for each entered keyword. The code estimates:
+- **Memory-only API keys:** API keys stay strictly in browser runtime memory while the page is open and are **never** written to `localStorage` or committed to the repository.
+- **Local browser storage:** Only non-secret workspace data is persisted in `localStorage`: language, theme, branding preferences, search history snapshots (max 20), watchlist videos (max 80), saved **Video Projects / Priority Basket** (max 50), and the non-secret image-API toggle.
+- **Direct provider requests:** YouTube, Gemini, OpenAI, and Anthropic calls go directly from your browser using the keys you provide. Always apply provider-side API key restrictions, spending caps, and referrer limits.
+- **Strict image proxy allowlist:** `/api/proxy-image` only permits `https://` requests to official YouTube image hosts with a 5 MB limit and 8-second timeout to prevent SSRF abuse.
+- **No private Google/Studio access:** freediQ cannot read private YouTube Studio CTR, impressions, retention curves, revenue, or audience geography.
 
-- **Demand:** a logarithmic transformation of the sample’s average public views.
+---
 
-- **Title saturation:** the share of sampled titles containing the exact entered phrase.
+## SEO Notes for the Deployed Website
 
-- **Opportunity:** an inverse estimate derived from title saturation, bounded by the code’s minimum and maximum.
+A GitHub `README.md` helps developers, creators, and search engines understand the repository, but on-page website SEO depends on the deployed HTML entry point (`index.html`):
 
-- **Combined score:** 40% estimated demand, 35% opportunity, and 25% inverse title saturation.
+1. **Keep `<meta name="description">`, `og:description`, and `twitter:card` synced** with the latest features (note: update older descriptions mentioning "prompt gallery" to reflect **Competitor Video Studio, AI Vision thumbnail analysis, and Priority Projects**).
+2. Add a `<link rel="canonical">` pointing to your primary production URL and a branded `1200×630` `og:image` preview card.
+3. Add a favicon and truthful `WebApplication` JSON-LD structured data block.
+4. If expanding into a public SaaS/docs site, publish dedicated crawlable landing pages for each major workflow (Competitor Teardown, Tag Spy & Gap Finder, Title A/B Analyzer, Script & Director Studio) rather than thin keyword pages.
+5. Verify indexing, canonical tags, and mobile Core Web Vitals in Google Search Console.
 
-These numbers describe the sample and the app’s formula. They are not monthly searches, search-volume forecasts, or metrics published by YouTube or Google. Search results vary with query, region, language, time, and API availability.
+Avoid keyword stuffing or misleading promises like "guaranteed #1 ranking" or "guaranteed viral views."
 
-### Demo data
+---
 
-Demo Data buttons display synthetic examples to demonstrate the interface. Demo figures are not live channel or video statistics and should not be used as evidence in decisions.
+## Disclaimer & Author
 
-## SEO notes for the deployed website
-
-A README helps people and search engines understand the GitHub repository, but it does not add metadata to the deployed application. The supplied `index.html` includes a page title, a viewport declaration, an Arabic document language, and a responsive interface. Its `<head>` does not include a meta description, canonical URL, Open Graph/Twitter sharing metadata, or structured data. The main tools are sections of a single-page interface rather than separate, crawlable content pages.
-
-Recommended next steps for the public website:
-
-1. Add an accurate, unique `<meta name="description">` and a descriptive title to the page’s `<head>`.
-
-1. Add canonical and Open Graph/Twitter metadata using the real deployed domain and a branded preview image.
-
-1. Add a favicon and a truthful `WebApplication` structured-data block where appropriate.
-
-1. Publish useful, crawlable landing pages for major features, each with its own URL, title, description, and original explanatory content. Avoid thin pages that repeat keywords.
-
-1. Verify crawlability, canonical URLs, mobile performance, and indexing in Google Search Console after deployment.
-
-Avoid keyword stuffing and claims such as “guaranteed views” or “guaranteed first place on Google.” GitHub Topics improve repository categorization and discovery; they do not guarantee search rankings.
-
-## Technical notes
-
-- The application is implemented in one `index.html` file with inline CSS and JavaScript; this repository has no build command or package manifest in the supplied version.
-
-- The interface supports Arabic RTL and English LTR, a responsive sidebar, light and dark themes, and keyboard-visible focus styles.
-
-- External services used by the code include YouTube Data API, Gemini, OpenAI, Anthropic, GitHub API/raw content, rss2json, Google Fonts, and Font Awesome CDN.
-
-- The Bahijix social accounts and YouTube channel identifiers are hard-coded. Make these configurable before presenting this exact build as a fully generic, white-label tool.
-
-- This project is not affiliated with or endorsed by YouTube, Google, OpenAI, Anthropic, GitHub, vidIQ, or TubeBuddy.
-
-## Author
+This project is not affiliated with, sponsored by, or endorsed by YouTube, Google, OpenAI, Anthropic, vidIQ, or TubeBuddy.
 
 Created by **Bahijix**.
 
 [YouTube](https://www.youtube.com/@bahijix) · [Instagram](https://www.instagram.com/bahijix/) · [TikTok](https://www.tiktok.com/@bahijix) · [Facebook](https://www.facebook.com/bahijix)
 
-© Bahijix. All rights reserved. Add a `LICENSE` file if you intend to grant others explicit permission to use, modify, or redistribute the code. A public GitHub repository alone does not specify reuse rights.
+© Bahijix. All rights reserved. Add a `LICENSE` file if you intend to grant others explicit permission to use, modify, or redistribute the code.
