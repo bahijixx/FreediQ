@@ -6,6 +6,28 @@
 
 ---
 
+## Screenshots
+
+<p align="center">
+  <img src="01-keywords-suggest.png.webp" width="100%" alt="freediQ Keywords &amp; Suggest lab — YouTube &amp; Google autocomplete, optimal tag pack builder, and competitor tag gap finder">
+</p>
+
+<p align="center"><em>Keywords &amp; Suggest Lab — autocomplete search intent, 500-character tag pack builder, and competitor gap finder</em></p>
+
+<p align="center">
+  <img src="02-video-director.png.webp" width="100%" alt="freediQ Video Director — synced AI script and shot list">
+</p>
+
+<p align="center"><em>Video Director — synced AI script &amp; shot planner</em></p>
+
+<p align="center">
+  <img src="03-thumbnail-studio.png.webp" width="100%" alt="freediQ Thumbnail Studio — prompt builder with mobile and competitor feed previews">
+</p>
+
+<p align="center"><em>Thumbnail Studio — prompt builder with mobile / competitor feed previews</em></p>
+
+---
+
 ## Key Highlights
 
 - **Zero Install — Single-File Web App:** Open the live GitHub Pages app directly or download `index.html` and launch it locally in any modern browser.
