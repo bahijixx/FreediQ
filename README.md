@@ -6,17 +6,7 @@
 
 [GitHub repository](https://github.com/bahijixx/FreediQ) · **Live app:** [https://bahijixx.github.io/FreediQ/](https://bahijixx.github.io/FreediQ/) · **Author:** [Bahijix](https://www.youtube.com/@bahijix)
 
-## GitHub Topics
 
-Add these as repository **Topics** in GitHub repository settings. Topics are separate from README text; listing them here does not apply them automatically.
-
-`youtube` · `youtube-analytics` · `youtube-seo` · `youtube-keyword-research` · `youtube-creator-tools` · `competitor-analysis` · `content-gap-analysis` · `ai-content-creation` · `youtube-script-generator` · `video-planning` · `thumbnail-design` · `multimodal-ai` · `arabic` · `bilingual` · `react` · `typescript` · `vite` · `tailwindcss`
-
-### Target Search Terms
-
-YouTube competitor analysis, YouTube SEO tool, YouTube tag extractor, YouTube keyword research Arabic, bilingual Arabic English YouTube tool, YouTube autocomplete search intent, AI YouTube script writer, video shot list planner, YouTube thumbnail analyzer AI Vision, YouTube title A/B analyzer, 1of10 outlier multiplier, YouTube creator project planner.
-
----
 
 ## Screenshots
 
