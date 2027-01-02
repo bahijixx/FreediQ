@@ -2,7 +2,7 @@
 
 **freediQ by Bahijix** is a bilingual (**Arabic RTL / English LTR**) YouTube research, SEO, competitor teardown, and AI video production workspace. It combines live public YouTube market analytics, real YouTube & Google autocomplete intent discovery, a Google Studio-style **Competitor Video Studio** with **AI Vision thumbnail analysis**, a synced **AI Script & Video Director** shot table, a **Thumbnail Studio** with mobile/competitor feed previews, and a persistent **Priority Basket & Video Projects Hub** with Excel (`.csv`), Text (`.txt`), and printable HTML/PDF exports.
 
-> **Suggested GitHub repository description:** Bilingual YouTube creator toolkit for market & competitor research, exact video tag spying, AI Vision thumbnail teardown, YouTube/Google autocomplete intent, A/B title scoring, synced AI scripts & shot planning, and video project briefs.
+
 
 [GitHub repository](https://github.com/bahijixx/FreediQ) · **Live app:** [https://bahijixx.github.io/FreediQ/](https://bahijixx.github.io/FreediQ/) · **Author:** [Bahijix](https://www.youtube.com/@bahijix)
 
